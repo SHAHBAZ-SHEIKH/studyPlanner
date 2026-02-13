@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4F46E5;
+  /* Indigo 600 */
+  --color-secondary: #0EA5E9;
+  /* Sky 500 */
+
+  --font-display: 'Inter', sans-serif;
+}
+
+/* Custom Base Styles */
+@layer base {
+  body {
+    @apply antialiased bg-slate-50 text-slate-900;
+  }
+
+  html.dark body {
+    @apply bg-slate-900 text-slate-100;
+  }
+}
+
+/* Glassmorphism Utilities */
+@utility glass {
+  @apply bg-white/70 backdrop-blur-lg border border-white/20 shadow-xl;
+}
+
+@utility glass-dark {
+  @apply bg-slate-800/70 backdrop-blur-lg border border-white/10 shadow-xl;
+}
